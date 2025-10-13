@@ -5,9 +5,7 @@ import Link from 'next/link';
 
 export default function CTA() {
   // Texto prellenado para WhatsApp (URL-encoded)
-  const waText =
-    'Hola,%20me%20gustaría%20hablar%20con%20un%20experto%20sobre%20un%20envío%20marítimo.%20Mi%20nombre%20es%20[su%20nombre]%20y%20mi%20teléfono%20es%20[su%20teléfono].';
-
+  
   return (
     <section aria-labelledby="cta-title" className="relative isolate bg-slate-800">
       {/* Fondo opcional: /public/images/cta-bg.jpg
