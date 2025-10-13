@@ -38,10 +38,10 @@ export default function CTA() {
 
               {/* WhatsApp directo con mensaje prellenado */}
               <a
-                href={`https://wa.me/13058513004?text=${waText}`}
+                href="tel:+13058513004"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Abrir WhatsApp para hablar con un experto"
+                aria-label="Hablar con un experto"
                 className="w-full sm:w-auto rounded-md border border-slate-300 px-5 py-3 text-center text-sm font-semibold text-slate-900 hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400"
               >
                 Hablar con un Experto

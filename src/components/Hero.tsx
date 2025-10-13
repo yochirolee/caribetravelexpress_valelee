@@ -155,7 +155,7 @@ export default function Hero() {
           alt="Olas del Caribe"
           fill
           priority
-          className="absolute inset-0 -z-10 object-cover"
+          className="absolute inset-0 -z-10 object-cover object-left md:object-center"
         />
         {/* Overlay fuerte para contraste */}
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/60 via-black/40 to-black/20" />
