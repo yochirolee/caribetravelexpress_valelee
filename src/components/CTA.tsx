@@ -1,28 +1,57 @@
-import { ctaDetails } from "@/data/cta"
+// src/components/CTA.tsx
+'use client';
 
+import Link from 'next/link';
 
-const CTA: React.FC = () => {
-    return (
-        <section id="cta" className="mt-10 mb-5 lg:my-20">
-            <div className="relative h-full w-full z-10 mx-auto py-12 sm:py-20">
-                <div className="h-full w-full">
-                    <div className="rounded-3xl opacity-95 absolute inset-0 -z-10 h-full w-full bg-[#050a02] bg-[linear-gradient(to_right,#12170f_1px,transparent_1px),linear-gradient(to_bottom,#12170f_1px,transparent_1px)] bg-[size:6rem_4rem]">
-                        <div className="rounded-3xl absolute bottom-0 left-0 right-0 top-0 bg-[radial-gradient(circle_600px_at_50%_500px,#1C1C02,transparent)]"></div>
-                    </div>
+export default function CTA() {
+  // Texto prellenado para WhatsApp (URL-encoded)
+  const waText =
+    'Hola,%20me%20gustaría%20hablar%20con%20un%20experto%20sobre%20un%20envío%20marítimo.%20Mi%20nombre%20es%20[su%20nombre]%20y%20mi%20teléfono%20es%20[su%20teléfono].';
 
-                    <div className="h-full flex flex-col items-center justify-center text-white text-center px-5">
-                        <h2 className="text-2xl sm:text-3xl md:text-5xl md:leading-tight font-semibold mb-4 max-w-2xl">{ctaDetails.heading}</h2>
+  return (
+    <section aria-labelledby="cta-title" className="relative isolate bg-slate-800">
+      {/* Fondo opcional: /public/images/cta-bg.jpg
+      <div className="absolute inset-0 -z-10 bg-[url('/images/cta-bg.jpg')] bg-cover bg-center" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-black/50" aria-hidden="true" />
+      */}
 
-                        <p className="mx-auto max-w-xl md:px-5">{ctaDetails.subheading}</p>
+      <div className="mx-auto max-w-7xl px-6 py-10 sm:py-14 lg:px-8">
+        <div className="mx-auto max-w-3xl rounded-xl bg-slate-100/90 p-6 shadow-lg ring-1 ring-black/10 backdrop-blur sm:p-8">
+          <div className="text-center">
+            <h2 id="cta-title" className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              ¿Listo para enviar su carga?
+            </h2>
+            <p className="mt-2 text-base text-slate-700 sm:text-lg">
+              Obtenga una cotización personalizada para sus necesidades de transporte marítimo.
+              Nuestro equipo de expertos está listo para ayudarle.
+            </p>
 
-                        <div className="mt-4 flex flex-col sm:flex-row items-center sm:gap-4">
+            <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+              {/* Lleva a la sección de contacto real */}
+              <Link
+                href="tel:+13058513004"
+                aria-label="Ir a la sección de contacto para solicitar una cotización"
+                className="w-full sm:w-auto rounded-md bg-yellow-700 px-5 py-3 text-center text-sm font-semibold text-white shadow hover:bg-yellow-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-700"
+              >
+                Solicitar Cotización
+              </Link>
 
-                        </div>
-                    </div>
-                </div>
+              {/* WhatsApp directo con mensaje prellenado */}
+              <a
+                href={`https://wa.me/13058513004?text=${waText}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir WhatsApp para hablar con un experto"
+                className="w-full sm:w-auto rounded-md border border-slate-300 px-5 py-3 text-center text-sm font-semibold text-slate-900 hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400"
+              >
+                Hablar con un Experto
+              </a>
             </div>
-        </section>
-    )
-}
 
-export default CTA
+           
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
