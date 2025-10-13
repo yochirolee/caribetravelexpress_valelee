@@ -151,7 +151,7 @@ export default function Hero() {
       <div className="relative isolate px-6 pt-24 pb-20 sm:pt-32 lg:pt-36 lg:px-8">
         {/* Fondo foto */}
         <Image
-          src="/images/ocean1.png"
+          src="/images/ocean2.png"
           alt="Olas del Caribe"
           fill
           priority
